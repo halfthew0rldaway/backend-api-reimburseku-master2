@@ -1,0 +1,47 @@
+{
+    "version": 2,
+     "builds": [
+        {
+            "src": "api/index.php",
+            "use": "vercel-php@0.7.1"
+        },
+        {
+            "src": "/public/**",
+            "use": "@vercel/static"
+        }
+    ],
+    "public": true,
+    "framework": null,
+    
+   
+    
+    "routes": [
+        {
+            "src": "/api/(.*)",
+            "dest": "/api/index.php"
+        },
+        {
+            "src": "/(.*)",
+            "dest": "/api/index.php"
+        }
+    ],
+    "outputDirectory": "public",
+    "env": {
+        "APP_ENV": "production",
+        "APP_DEBUG": "true",
+        "DB_CONNECTION": "pgsql",
+        "DB_URL": "postgres://5d5b1e2b396fd456a61c34683707e4f0b6ee2555bd828d9a369bbdf139d4f353:sk_vORr2LKKdhwIMdGGcufm_@db.prisma.io:5432/postgres?sslmode=require",
+        "APP_URL": "https://backend-api-reimburseku.vercel.app/",
+        "BLOB_READ_WRITE_TOKEN": "vercel_blob_rw_B8Vqb2GyGxHaPCLl_Pnfqmj3guNIXIc7m0O64Af0J1JKAIq",
+        "APP_KEY": "base64:qdGElPHYCjhmuISKBKSc37m0mxRN7qC/6wMHncFmf+c=",
+        "APP_CONFIG_CACHE": "/tmp/config.php",
+        "APP_EVENTS_CACHE": "/tmp/events.php",
+        "APP_PACKAGES_CACHE": "/tmp/packages.php",
+        "APP_ROUTES_CACHE": "/tmp/routes.php",
+        "APP_SERVICES_CACHE": "/tmp/services.php",
+        "VIEW_COMPILED_PATH": "/tmp",
+        "CACHE_DRIVER": "array",
+        "LOG_CHANNEL": "stderr",
+        "SESSION_DRIVER": "cookie"
+    }
+}

@@ -1,0 +1,2215 @@
+{
+  "info": {
+    "_postman_id": "a25512a4-56da-4bed-8890-b536f46e141d",
+    "name": "Reimburseku",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "50455598"
+  },
+  "item": [
+    {
+      "name": "Employee",
+      "item": [
+        {
+          "name": "GET Employee",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "5|MboFxxCcgSANAof7UCCoSuCEzc8zxwmP0VWEt6nY853bf6d6",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/employee?page=2",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "employee"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "2"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Employee by ID",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "5|MboFxxCcgSANAof7UCCoSuCEzc8zxwmP0VWEt6nY853bf6d6",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/employee",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "employee"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Employee",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "5|MboFxxCcgSANAof7UCCoSuCEzc8zxwmP0VWEt6nY853bf6d6",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/user",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "user"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "UPDATE Employee",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "5|MboFxxCcgSANAof7UCCoSuCEzc8zxwmP0VWEt6nY853bf6d6",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "role_id",
+                  "value": "1",
+                  "type": "text"
+                },
+                {
+                  "key": "account_payout_id",
+                  "value": "1",
+                  "type": "text"
+                },
+                {
+                  "key": "name",
+                  "value": "Paqih",
+                  "type": "text"
+                },
+                {
+                  "key": "email",
+                  "value": "faqih@test.com",
+                  "type": "text"
+                },
+                {
+                  "key": "password",
+                  "value": "password",
+                  "type": "text"
+                },
+                {
+                  "key": "phone",
+                  "value": "08521387",
+                  "type": "text"
+                },
+                {
+                  "key": "address",
+                  "value": "Jln rawa dollar",
+                  "type": "text"
+                },
+                {
+                  "key": "position",
+                  "value": "QA Tester",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/employee/5",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "employee",
+                "5"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE Employee",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "1|s3H8N2CnNgTCh5rfVFAkSvZl525M5Nqd3zSZFuBe11a1d254",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/employee/delete/2",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "employee",
+                "delete",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Reimburse",
+      "item": [
+        {
+          "name": "GET Reimburse by ID",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "2|ZA0VVFhyEMm51KhdQsu6ShbOVTcE9XRw9Sy5XPeu140ac735",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/reimburse/detail/1",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "reimburse",
+                "detail",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Reimburse by User Logged In",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "5|L4T7nvzRYxXkhmmQZ7sbxorwO8ep7xuLXyH0Rbt87dcad5e0",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/reimburse/my-reimbursements",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "reimburse",
+                "my-reimbursements"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET All Reimburse",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "email",
+                  "value": "jabar@test.com",
+                  "type": "text",
+                  "uuid": "78111bca-b3ac-42fd-add3-01dd68c9dfb0",
+                  "disabled": true
+                },
+                {
+                  "key": "password",
+                  "value": "password",
+                  "type": "text",
+                  "uuid": "2f4be8f7-0ba9-4b6e-b0e2-69e491ef0356",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{url}}/api/reimburse/",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "reimburse",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Reimburse",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "category_id",
+                  "value": "1",
+                  "type": "text",
+                  "description": "required"
+                },
+                {
+                  "key": "employees_id",
+                  "value": "1",
+                  "type": "text",
+                  "description": "required",
+                  "uuid": "2f4be8f7-0ba9-4b6e-b0e2-69e491ef0356"
+                },
+                {
+                  "key": "description",
+                  "value": "tes",
+                  "description": "optional",
+                  "type": "text",
+                  "uuid": "2b9895d6-e104-4f32-b5a5-cb2d4d980466"
+                },
+                {
+                  "key": "amount",
+                  "value": "30000",
+                  "description": "required",
+                  "type": "text",
+                  "uuid": "9bb353f6-bc8b-49dd-98ea-014e114a2a4f"
+                },
+                {
+                  "key": "attachment",
+                  "description": "required",
+                  "type": "file",
+                  "uuid": "1de16229-15de-4805-9db8-c210e36f678e",
+                  "src": "/Users/muhammadjabbar/Downloads/class-diagram.png"
+                },
+                {
+                  "key": "expense_date",
+                  "value": "2026-04-10",
+                  "type": "text",
+                  "uuid": "35e5b068-89c1-486b-afd0-92a9900e7948"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/reimburse/save",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "reimburse",
+                "save"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "UPDATE Reimburse",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "5|MboFxxCcgSANAof7UCCoSuCEzc8zxwmP0VWEt6nY853bf6d6",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "_method",
+                  "value": "PUT",
+                  "type": "text",
+                  "uuid": "d031f1ce-42b0-4a4f-be29-aeb0cffd34f0",
+                  "disabled": true
+                },
+                {
+                  "key": "category_id",
+                  "value": "1",
+                  "type": "text"
+                },
+                {
+                  "key": "employees_id",
+                  "value": "4",
+                  "type": "text"
+                },
+                {
+                  "key": "description",
+                  "value": "tes",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "amount",
+                  "value": "8000",
+                  "type": "text"
+                },
+                {
+                  "key": "expense_date",
+                  "value": "2026-03-04",
+                  "type": "text"
+                },
+                {
+                  "key": "attachment",
+                  "value": "",
+                  "type": "text",
+                  "uuid": "21c0fb38-b8fc-4d44-8426-c25a1f9386ad",
+                  "disabled": true
+                },
+                {
+                  "key": "attachment",
+                  "type": "file",
+                  "uuid": "21c0fb38-b8fc-4d44-8426-c25a1f9386ad",
+                  "src": [
+                    "/Users/muhammadjabbar/Downloads/class-diagram.png",
+                    "/Users/muhammadjabbar/Downloads/M_01-DOC002_Ebupot_2126_English_BPA1_id-fo-xsl_DN2026639039962796706935000.pdf"
+                  ]
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/reimburse/2",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "reimburse",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE Reimburse",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "5|MboFxxCcgSANAof7UCCoSuCEzc8zxwmP0VWEt6nY853bf6d6",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/reimburse/delete/2",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "reimburse",
+                "delete",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Category",
+      "item": [
+        {
+          "name": "GET All Category",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "5|MboFxxCcgSANAof7UCCoSuCEzc8zxwmP0VWEt6nY853bf6d6",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/category/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "category",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Category",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "10|om65wPDUHNIOG3GHwYQG6Jv14AO3AwZznHYBY4Ah78e36fba",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "category_name",
+                  "value": "Servis Laptop",
+                  "type": "text",
+                  "uuid": "9b985313-092b-4019-9725-a973b4d186fa"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/category/save",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "category",
+                "save"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "UPDATE Category",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "10|om65wPDUHNIOG3GHwYQG6Jv14AO3AwZznHYBY4Ah78e36fba",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "category_name",
+                  "value": "Servis Laptop",
+                  "type": "text",
+                  "uuid": "9b985313-092b-4019-9725-a973b4d186fa",
+                  "disabled": true
+                },
+                {
+                  "key": "description",
+                  "value": "Jika ada kebutuhan servis laptop ",
+                  "type": "text",
+                  "uuid": "015feffb-ee36-4214-816f-7e1eb3c0bbb7"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/category/4",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "category",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE Category",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "10|om65wPDUHNIOG3GHwYQG6Jv14AO3AwZznHYBY4Ah78e36fba",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/category/delete/4",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "category",
+                "delete",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Provider",
+      "item": [
+        {
+          "name": "GET All Provider",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/provider?page=1",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "provider"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Provider",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "10|om65wPDUHNIOG3GHwYQG6Jv14AO3AwZznHYBY4Ah78e36fba",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "provider_name",
+                  "value": "Bank Central Asia (BCA)",
+                  "type": "text",
+                  "uuid": "9b985313-092b-4019-9725-a973b4d186fa"
+                },
+                {
+                  "key": "provider_type",
+                  "value": "bank-transfer",
+                  "type": "text",
+                  "uuid": "9cf98c72-d6ce-4c5a-8461-f491cac7913a"
+                },
+                {
+                  "key": "code_provider",
+                  "value": "bca",
+                  "type": "text",
+                  "uuid": "a5c0d4f1-9d23-4d5b-944b-33c9ff687686"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/provider/save",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "provider",
+                "save"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "UPDATE Provider",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "10|om65wPDUHNIOG3GHwYQG6Jv14AO3AwZznHYBY4Ah78e36fba",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "category_name",
+                  "value": "Servis Laptop",
+                  "type": "text",
+                  "uuid": "9b985313-092b-4019-9725-a973b4d186fa",
+                  "disabled": true
+                },
+                {
+                  "key": "description",
+                  "value": "Jika ada kebutuhan servis laptop ",
+                  "type": "text",
+                  "uuid": "015feffb-ee36-4214-816f-7e1eb3c0bbb7"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/category/4",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "category",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE Provider",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "10|om65wPDUHNIOG3GHwYQG6Jv14AO3AwZznHYBY4Ah78e36fba",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/category/delete/4",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "category",
+                "delete",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Roles",
+      "item": [
+        {
+          "name": "GET All Roles",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "5|MboFxxCcgSANAof7UCCoSuCEzc8zxwmP0VWEt6nY853bf6d6",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/role?page=1",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "role"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Roles",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "10|om65wPDUHNIOG3GHwYQG6Jv14AO3AwZznHYBY4Ah78e36fba",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "role_name",
+                  "value": "Ceo",
+                  "type": "text",
+                  "uuid": "9b985313-092b-4019-9725-a973b4d186fa"
+                },
+                {
+                  "key": "description",
+                  "value": "",
+                  "type": "text",
+                  "uuid": "9cf98c72-d6ce-4c5a-8461-f491cac7913a",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/role/save",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "role",
+                "save"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "UPDATE Roles",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "10|om65wPDUHNIOG3GHwYQG6Jv14AO3AwZznHYBY4Ah78e36fba",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "role_name",
+                  "value": "Ceo Kondang",
+                  "type": "text"
+                },
+                {
+                  "key": "description",
+                  "value": "",
+                  "type": "text",
+                  "uuid": "015feffb-ee36-4214-816f-7e1eb3c0bbb7",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/role/4",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "role",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE Roles",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "10|om65wPDUHNIOG3GHwYQG6Jv14AO3AwZznHYBY4Ah78e36fba",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/role/delete/4",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "role",
+                "delete",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Reimbursement Message",
+      "item": [
+        {
+          "name": "GET All Message",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/reimbursement-message?page=1",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "reimbursement-message"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET All Message By Id",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/reimbursement-message/1",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "reimbursement-message",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Message",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "receiver_id",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "9b985313-092b-4019-9725-a973b4d186fa"
+                },
+                {
+                  "key": "sender_id",
+                  "value": "6",
+                  "type": "text",
+                  "uuid": "9cf98c72-d6ce-4c5a-8461-f491cac7913a"
+                },
+                {
+                  "key": "message_content",
+                  "value": "Tolong cepat cepat",
+                  "type": "text",
+                  "uuid": "044fcf8e-0519-4c04-9d34-86568d96d1de"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/reimbursement-message/save",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "reimbursement-message",
+                "save"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "UPDATE Message",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "receiver_id",
+                  "value": "1",
+                  "type": "text"
+                },
+                {
+                  "key": "sender_id",
+                  "value": "6",
+                  "type": "text"
+                },
+                {
+                  "key": "message_content",
+                  "value": "Tolong cepat cepat A",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/reimbursement-message/1",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "reimbursement-message",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE Roles",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/reimbursement-message/delete/4",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "reimbursement-message",
+                "delete",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Approval Reimbursement",
+      "item": [
+        {
+          "name": "GET All Approval",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/approval-reimbursement?page=1",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "approval-reimbursement"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "LOG Approval",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/approval-reimbursement/log/1",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "approval-reimbursement",
+                "log",
+                "1"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Approval By ID",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "5|MboFxxCcgSANAof7UCCoSuCEzc8zxwmP0VWEt6nY853bf6d6",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/approval-reimbursement/1",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "approval-reimbursement",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "UPDATE Approval Reimbursement",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "status",
+                  "value": "APPROVED",
+                  "type": "text",
+                  "description": "APPROVED|REJECTED"
+                },
+                {
+                  "key": "rejection_reason",
+                  "value": "Reimburse tidak valid!",
+                  "description": "Jika Reject wajib di isi",
+                  "type": "text",
+                  "uuid": "308783b9-0fa6-4f4e-845d-e56085ab7999",
+                  "disabled": true
+                },
+                {
+                  "key": "total_amount",
+                  "value": "80000",
+                  "description": "Jika Approved Wajib di isi",
+                  "type": "text",
+                  "uuid": "7d5928ef-6e11-409f-aba0-51415f2e0a61"
+                },
+                {
+                  "key": "transfer_receipt",
+                  "description": "nullable",
+                  "type": "file",
+                  "uuid": "7a7621ab-123f-4862-87e1-547782670fad",
+                  "src": "/Users/muhammadjabbar/Downloads/class-diagram.png"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/approval-reimbursement/2",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "approval-reimbursement",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE Approval Reimbursement",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}{",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/approval-reimbursement/delete/4",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "approval-reimbursement",
+                "delete",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Company Deposit",
+      "item": [
+        {
+          "name": "GET All Company Deposit",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/deposit?page=1",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "deposit"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Company Deposit",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "h2vZKoBMU9u6GjnZBGErACxntJ6JFJtkNTVsNXfL1f80ae81",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "bank_ref_number",
+                  "value": "ref_323132",
+                  "type": "text",
+                  "uuid": "9b985313-092b-4019-9725-a973b4d186fa",
+                  "description": "required"
+                },
+                {
+                  "key": "amount",
+                  "value": "5000000",
+                  "type": "text",
+                  "uuid": "9cf98c72-d6ce-4c5a-8461-f491cac7913a",
+                  "description": "required"
+                },
+                {
+                  "key": "transaction_date",
+                  "value": "2026-04-08",
+                  "description": "required",
+                  "type": "text",
+                  "uuid": "df481cfa-1ecc-47ec-bf22-583dac200e94"
+                },
+                {
+                  "key": "source_fund_id",
+                  "value": "1",
+                  "description": "required",
+                  "type": "text",
+                  "uuid": "2ebce2c5-86e0-4944-ac3c-2a80f8bc6d63"
+                },
+                {
+                  "key": "notes",
+                  "value": "tes",
+                  "description": "nullable",
+                  "type": "text",
+                  "uuid": "9a85edfc-76d6-4d66-80c7-e33bdce084e8"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/deposit/save",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "deposit",
+                "save"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "UPDATE Company Deposit",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "bank_ref_number",
+                  "value": "ref_3231325",
+                  "type": "text"
+                },
+                {
+                  "key": "amount",
+                  "value": "2000000",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "transaction_date",
+                  "value": "2026-04-16",
+                  "type": "text"
+                },
+                {
+                  "key": "source_fund_id",
+                  "value": "1",
+                  "type": "text"
+                },
+                {
+                  "key": "notes",
+                  "value": "tes23222",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{url}}/api/deposit/1",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "deposit",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE Company Deposit",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/deposit/delete/1",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "deposit",
+                "delete",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Log Deposit",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/deposit/log/4",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "deposit",
+                "log",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Draft Deposit",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/deposit/draft/get",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "deposit",
+                "draft",
+                "get"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Recovery Deposit",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/deposit/recovery/1",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "deposit",
+                "recovery",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Balance Stats",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{Token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{url}}/api/deposit/get/balance-stats",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "deposit",
+                "get",
+                "balance-stats"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "email",
+              "value": "jabar@test.com",
+              "type": "text",
+              "uuid": "78111bca-b3ac-42fd-add3-01dd68c9dfb0"
+            },
+            {
+              "key": "password",
+              "value": "password",
+              "type": "text",
+              "uuid": "2f4be8f7-0ba9-4b6e-b0e2-69e491ef0356",
+              "disabled": true
+            },
+            {
+              "key": "email",
+              "value": "paqih@test.com",
+              "type": "text",
+              "uuid": "c439a282-64a0-4831-8887-b618a5824fdd",
+              "disabled": true
+            },
+            {
+              "key": "password",
+              "value": "password",
+              "type": "text",
+              "uuid": "0b5f505c-8049-433e-a858-06efa3bd6f63"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}/api/login",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET User",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{Token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/user",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "user"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "UPDATE Profile",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{Token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "role_id",
+              "value": "2",
+              "type": "text",
+              "description": "optional"
+            },
+            {
+              "key": "account_payout_id",
+              "value": "1",
+              "type": "text",
+              "description": "required"
+            },
+            {
+              "key": "name",
+              "value": "Paqih",
+              "type": "text",
+              "description": "required"
+            },
+            {
+              "key": "email",
+              "value": "faqih@test.com",
+              "type": "text",
+              "description": "required",
+              "uuid": "78111bca-b3ac-42fd-add3-01dd68c9dfb0"
+            },
+            {
+              "key": "password",
+              "value": "password",
+              "type": "text",
+              "description": "optional",
+              "uuid": "2f4be8f7-0ba9-4b6e-b0e2-69e491ef0356"
+            },
+            {
+              "key": "phone",
+              "value": "08521387",
+              "type": "text",
+              "description": "required"
+            },
+            {
+              "key": "address",
+              "value": "Jln rawa dollar",
+              "type": "text",
+              "description": "optional"
+            },
+            {
+              "key": "position",
+              "value": "QA Tester",
+              "type": "text",
+              "description": "required"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}/api/update-profile",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "update-profile"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "url",
+      "value": ""
+    }
+  ]
+}
